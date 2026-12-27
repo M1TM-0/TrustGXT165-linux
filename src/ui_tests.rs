@@ -27,8 +27,9 @@ fn key_event(h: &mut Harness<App>, key: Key, pressed: bool) {
 }
 
 fn shot(h: &mut Harness<App>, name: &str) {
+    // Also without images: lets popups and dialogs appear.
+    h.run_steps(8);
     if let Some(dir) = std::env::var_os("GXT165_SHOTS") {
-        h.run_steps(8);
         h.render().unwrap().save(std::path::Path::new(&dir).join(format!("{name}.png"))).unwrap();
     }
 }

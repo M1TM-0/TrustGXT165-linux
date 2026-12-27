@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Trust GXT 165
+Comment=Buttons, macros, DPI and lighting of the Trust GXT 165 mouse
+Exec=gxt165
+Icon=gxt165
+Terminal=false
+Categories=Settings;HardwareSettings;
+StartupWMClass=gxt165

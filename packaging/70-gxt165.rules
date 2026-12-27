@@ -1,0 +1,2 @@
+# Trust GXT 165: lets the logged-in user configure the mouse without root.
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="145f", ATTRS{idProduct}=="0276", TAG+="uaccess"
